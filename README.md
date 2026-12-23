@@ -16,6 +16,13 @@ My primary focus is **web development**, particularly using C#, ASP.NET Core, HT
 
 ### 🛠️ Technologies & Tools
 
+
+<h2>Technologies & Tools</h2>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,python,git,github,visualstudio&perline=9" />
+  </a>
+</p>
 - C# / .NET / ASP.NET Core
 - HTML5 / CSS3 / JavaScript
 - SQL Server

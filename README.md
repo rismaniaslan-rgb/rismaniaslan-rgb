@@ -18,7 +18,7 @@ My primary focus is **web development**, particularly using C#, ASP.NET Core, HT
 
 
 <h2>Technologies & Tools</h2>
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,python,git,github,visualstudio,blender,premiere,windows&perline=12" />
   </a>
